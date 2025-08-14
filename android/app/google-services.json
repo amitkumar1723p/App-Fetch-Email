@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "481307263692",
+    "project_id": "email-login-678fe",
+    "storage_bucket": "email-login-678fe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:481307263692:android:7f9f3fd80b25025fc8b869",
+        "android_client_info": {
+          "package_name": "com.fetchemails"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "481307263692-ojjtc84j0dr75vm0jm6g8hd127rlqcfj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fetchemails",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "481307263692-072kadd63s5c6ced7tnjc4jn6sf4n5i4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnl_T2PQjZut1U80SPuPEaf0ePgGsOLGg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "481307263692-072kadd63s5c6ced7tnjc4jn6sf4n5i4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
